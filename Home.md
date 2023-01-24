@@ -1,1 +1,1 @@
-Welcome to the JAMCo wiki!
+Welcome to the JAMCo wiki! Here you can find the meeting notes. Each meeting has its own page.
